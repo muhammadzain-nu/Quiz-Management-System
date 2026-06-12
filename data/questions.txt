@@ -1,0 +1,10 @@
+1|What does OOP stand for?|Object-Oriented Programming|Open Object Platform|Operator Overloading Process|Optional Output Protocol|A|Java|Easy
+2|Which keyword is used for inheritance in Java?|implements|inherits|extends|super|C|Java|Easy
+3|What is the default value of a boolean field in Java?|true|false|null|0|B|Java|Easy
+4|Which of these is NOT a Java access modifier?|private|protected|internal|public|C|Java|Hard
+5|What is encapsulation in OOP?|Hiding implementation details behind public interface|Running multiple threads simultaneously|Extending a parent class|Compiling code to bytecode|A|OOP Concepts|Medium
+6|Which interface guarantees add/update/delete/viewAll in this system?|Serializable|Comparable|Manageable|Runnable|C|OOP Concepts|Medium
+7|What exception is thrown on wrong credentials in this system?|LoginException|InvalidLoginException|AuthException|SecurityException|B|OOP Concepts|Hard
+8|Which data structure is used to store student answers in QuizEngine?|ArrayList|LinkedList|HashMap|TreeSet|C|Data Structures|Medium
+9|What does BufferedReader improve compared to FileReader?|Security|Performance via buffering|File size limit|Encoding|B|Java I/O|Medium
+10|Which date class is used for quiz result dates in this project?|java.util.Date|java.sql.Date|java.time.LocalDate|java.time.Instant|C|Java I/O|Hard
